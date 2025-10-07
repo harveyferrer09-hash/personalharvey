@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harvey Ferrer | Personal & Professional Info</title>
+  <style>
+    /* General Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background: url('https://t3.ftcdn.net/jpg/03/04/48/34/360_F_304483464_vR9SB4bBuvUxncZGcLmaqc64HjBPODLA.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #222;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 140px 20px 100px;
+      color: white;
+      background: rgba(0, 0, 0, 0.4);
+      backdrop-filter: blur(3px);
+    }
+
+    header h1 {
+      font-size: 3em;
+      letter-spacing: 2px;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+      animation: fadeInDown 1.5s ease;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 15px;
+      opacity: 0.9;
+      animation: fadeInUp 2s ease;
+    }
+
+    main {
+      padding: 60px 20px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .info-card {
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 30px;
+      border-radius: 16px;
+      width: 300px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+      text-align: center;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      animation: fadeIn 1.5s ease forwards;
+    }
+
+    .info-card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+
+    .info-card h3 {
+      color: #007bff;
+      font-size: 1.7em;
+      margin-bottom: 10px;
+    }
+
+    .info-card p {
+      color: #333;
+      font-size: 1em;
+      margin-bottom: 20px;
+    }
+
+    .info-card a {
+      display: inline-block;
+      background-color: #007bff;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background-color 0.3s ease;
+    }
+
+    .info-card a:hover {
+      background-color: #0056b3;
+    }
+
+    footer {
+      text-align: center;
+      background-color: rgba(0, 0, 0, 0.8);
+      color: white;
+      padding: 20px 10px;
+      font-size: 0.9em;
+      margin-top: 50px;
+      letter-spacing: 1px;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.3em;
+      }
+      .info-card {
+        width: 90%;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to My Personal Page</h1>
+    <p>Hi! I’m <b>Harvey M. Ferrer</b> — Mechatronics Engineering Student</p>
+  </header>
+
+  <main>
+    <div class="info-card">
+      <h3>Personal Info</h3>
+      <p>Learn more about me, my hobbies, and my favorite music and websites.</p>
+      <a href="FERRER%20ACT1.html" target="_blank">View</a>
+    </div>
+
+    <div class="info-card">
+      <h3>Professional Info</h3>
+      <p>Explore my cover letter, education, skills, and engineering background.</p>
+      <a href="FERRER%20ACT%202.html" target="_blank">View</a>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Harvey M. Ferrer | All Rights Reserved
+  </footer>
+
+</body>
+</html>
